@@ -1,0 +1,40 @@
+# Google Sheets Sales Dashboard
+
+## Project Overview
+This project focuses on building a one-page interactive Sales Dashboard using Google Sheets to analyze sales performance and visualize business data.
+
+## Dataset
+The dataset contains 12 sample sales records from January to March 2026.
+
+**Columns:**
+- Date
+- Product
+- Region
+- Sales
+- Quantity
+
+## Dashboard Features
+
+### KPI Cards
+- Total Sales
+- Total Quantity
+- Total Orders
+- Average Sales
+
+### Visualizations
+1. Monthly Sales Trend – Line Chart
+2. Sales by Product – Column Chart
+3. Sales by Region – Pie Chart
+4. Quantity by Product – Bar Chart
+
+### Interactive Filter
+- Region-wise filter to analyze North, South, East and West regions.
+- Dashboard metrics and charts update based on the selected region.
+
+## Tools Used
+- Google Sheets
+- Spreadsheet Formulas
+- Charts and Data Visualization
+- Data Analysis
+
+## Skills Learned
